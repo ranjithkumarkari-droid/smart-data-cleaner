@@ -1,0 +1,5 @@
+customer_id,full_name,email_address,city
+001,Ada Example,ada@example.com,Memphis
+002,Robin Example,Unknown,Austin
+003,Sam Example,Unknown,Chicago
+004,Jordan Example,jordan@example.com,Seattle

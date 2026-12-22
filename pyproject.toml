@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-data-cleaner"
+version = "0.1.0"
+description = "Local, transparent CSV and Excel data cleaning with quality reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["csv", "excel", "data-quality", "data-cleaning"]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1,<4"]
+
+[project.scripts]
+smart-clean = "smart_data_cleaner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

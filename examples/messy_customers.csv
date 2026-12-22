@@ -1,0 +1,7 @@
+Customer ID, Full Name , Email Address,City
+001, Ada Example ,ada@example.com, Memphis
+001,Ada Example,ada@example.com,Memphis
+002,Robin Example,,Austin
+003,Sam Example,NA,Chicago
+,,,
+004,Jordan Example,jordan@example.com,Seattle

@@ -1,0 +1,92 @@
+{
+  "before": {
+    "rows": 6,
+    "columns": [
+      {
+        "index": 0,
+        "name": "Customer ID",
+        "missing": 1,
+        "distinct_nonempty": 4
+      },
+      {
+        "index": 1,
+        "name": " Full Name ",
+        "missing": 1,
+        "distinct_nonempty": 5
+      },
+      {
+        "index": 2,
+        "name": " Email Address",
+        "missing": 2,
+        "distinct_nonempty": 3
+      },
+      {
+        "index": 3,
+        "name": "City",
+        "missing": 1,
+        "distinct_nonempty": 5
+      }
+    ],
+    "duplicate_rows": 0
+  },
+  "after": {
+    "rows": 4,
+    "columns": [
+      {
+        "index": 0,
+        "name": "customer_id",
+        "missing": 0,
+        "distinct_nonempty": 4
+      },
+      {
+        "index": 1,
+        "name": "full_name",
+        "missing": 0,
+        "distinct_nonempty": 4
+      },
+      {
+        "index": 2,
+        "name": "email_address",
+        "missing": 0,
+        "distinct_nonempty": 3
+      },
+      {
+        "index": 3,
+        "name": "city",
+        "missing": 0,
+        "distinct_nonempty": 4
+      }
+    ],
+    "duplicate_rows": 0
+  },
+  "changes": {
+    "trimmed_cells": 2,
+    "missing_tokens_replaced": 1,
+    "empty_rows_removed": 1,
+    "incomplete_rows_removed": 0,
+    "missing_cells_filled": 2,
+    "duplicates_removed": 1
+  },
+  "header_mapping": [
+    {
+      "index": 0,
+      "from": "Customer ID",
+      "to": "customer_id"
+    },
+    {
+      "index": 1,
+      "from": " Full Name ",
+      "to": "full_name"
+    },
+    {
+      "index": 2,
+      "from": " Email Address",
+      "to": "email_address"
+    },
+    {
+      "index": 3,
+      "from": "City",
+      "to": "city"
+    }
+  ]
+}
